@@ -1,0 +1,233 @@
+/* Configurações Gerais e Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde-escuro: #2d6a4f;
+    --verde-claro: #52b788;
+    --marrom-terra: #6c584c;
+    --fundo-claro: #f8f9fa;
+    --amarelo-destaque: #f9c74f;
+    --texto-escuro: #2b2d42;
+    --branco: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--texto-escuro);
+    background-color: var(--fundo-claro);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+/* Menu com Links de Navegação */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: var(--branco);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--verde-escuro);
+}
+
+.navbar .logo span {
+    color: var(--verde-claro);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--marrom-terra);
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--verde-claro);
+}
+
+/* Seção Principal (Hero) */
+.hero {
+    background: linear-gradient(rgba(45, 106, 79, 0.85), rgba(108, 88, 76, 0.4)), url('https://unsplash.com') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--branco);
+    padding: 0 20px;
+}
+
+.hero-content max-width {
+    max-width: 800px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.hero h2 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 30px;
+}
+
+.hero h2 strong {
+    color: var(--amarelo-destaque);
+}
+
+.btn-main {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: var(--verde-claro);
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.btn-main:hover {
+    background-color: var(--verde-escuro);
+    transform: translateY(-3px);
+}
+
+/* Seção de Importância */
+.importance {
+    padding: 80px 0;
+    background-color: var(--branco);
+}
+
+.importance h3 {
+    font-size: 32px;
+    color: var(--verde-escuro);
+    margin-bottom: 20px;
+}
+
+.importance p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: 0 auto;
+    color: var(--marrom-terra);
+}
+
+/* Seção do Tutorial (Cards com Flexbox) */
+.tutorial {
+    padding: 80px 0;
+    background-color: var(--fundo-claro);
+}
+
+.tutorial h3 {
+    font-size: 32px;
+    color: var(--verde-escuro);
+    margin-bottom: 50px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* Garante a responsividade em telas menores */
+}
+
+.card {
+    background-color: var(--branco);
+    border-radius: 15px;
+    padding: 35px 25px;
+    flex: 1;
+    min-width: 280px;
+    max-width: 340px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-top: 5px solid var(--verde-claro);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-top-color: var(--amarelo-destaque);
+}
+
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h4 {
+    font-size: 20px;
+    color: var(--verde-escuro);
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 15px;
+    color: var(--marrom-terra);
+}
+
+/* Rodapé / Espaço dos Alunos */
+footer {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 14px;
+}
+
+footer p:first-child {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+footer strong {
+    color: var(--amarelo-destaque);
+}
+
+/* Responsividade Básica para Celulares */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+}
